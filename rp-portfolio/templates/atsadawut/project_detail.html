@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+{% block content %}
+<h1>{{ project.title }}</h1>
+<div>
+    {% if project.image %}
+        <img src="{{ project.image.url }}" width="400">
+    {% endif %}
+    <p>{{ project.description }}</p>
+    <p>Technology: {{ project.technology }}</p>
+    <a href="{% url 'project_index' %}">Back to Projects</a>
+</div>
+{% endblock content %}
